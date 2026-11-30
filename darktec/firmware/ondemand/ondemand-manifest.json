@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-29T16:06:22.880Z",
+  "generatedAt": "2026-11-30T00:25:47.602Z",
   "sourceTag": "darktec-ondemand",
   "southSha": "5aae3e54",
   "officialSha": "e448c829",
   "files": [
     {
-      "name": "DarktecOff_repeater_lifepo4_1s__darktek-r-4-48-1__f868p95-bw62p5-sf9-cr7-tx22__cap7000__mod2__kdc0__e448c829.uf2",
+      "name": "DarktecOff_repeater_lifepo4_1s__shel-6kv-2w__f868p7-bw62p5-sf7-cr7-tx8__cap5200__mod3__e448c829.uf2",
       "size": 725504,
-      "url": "./firmware/ondemand/DarktecOff_repeater_lifepo4_1s__darktek-r-4-48-1__f868p95-bw62p5-sf9-cr7-tx22__cap7000__mod2__kdc0__e448c829.uf2"
+      "url": "./firmware/ondemand/DarktecOff_repeater_lifepo4_1s__shel-6kv-2w__f868p7-bw62p5-sf7-cr7-tx8__cap5200__mod3__e448c829.uf2"
     },
     {
-      "name": "DarktecOff_repeater_lifepo4_1s__darktek-r-4-48-1__f868p95-bw62p5-sf9-cr7-tx22__cap7000__mod2__kdc0__e448c829.zip",
-      "size": 363475,
-      "url": "./firmware/ondemand/DarktecOff_repeater_lifepo4_1s__darktek-r-4-48-1__f868p95-bw62p5-sf9-cr7-tx22__cap7000__mod2__kdc0__e448c829.zip"
+      "name": "DarktecOff_repeater_lifepo4_1s__shel-6kv-2w__f868p7-bw62p5-sf7-cr7-tx8__cap5200__mod3__e448c829.zip",
+      "size": 363443,
+      "url": "./firmware/ondemand/DarktecOff_repeater_lifepo4_1s__shel-6kv-2w__f868p7-bw62p5-sf7-cr7-tx8__cap5200__mod3__e448c829.zip"
     },
     {
       "name": "Darktec_companion_radio_ble_liion_1s_adc__darktec__f869p075-bw62p5-sf8-cr8-tx22__5c730189.uf2",
